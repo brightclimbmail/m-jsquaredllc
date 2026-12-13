@@ -431,3 +431,34 @@ h2{font-size:clamp(1.9rem,3.6vw,2.8rem)}
 .mike-quote{font:700 clamp(1.5rem,2.6vw,2rem)/1.25 var(--serif);margin-bottom:1rem;position:relative}
 .mike-sig{color:var(--brass);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem;margin:0}
 .cta-line{background:var(--stone);border-left:4px solid var(--gold);padding:1rem 1.2rem;border-radius:6px}
+
+/* ===== Large, high-contrast text (older readers) ===== */
+html{font-size:125%}
+:root{--text:#111827;--muted:#374151}
+body{font-size:1.1rem;line-height:1.65}
+p,li{max-width:68ch}
+.lede,.lede-dark{font-size:1.15rem}
+.hero h1{font-size:clamp(2.1rem,4.4vw,3.5rem)}
+.hero-sm h1{font-size:clamp(1.9rem,3.8vw,3rem)}
+h2{font-size:clamp(1.6rem,3vw,2.3rem)}
+.svc-tile h3,.value h3,.step h3{font-size:1.2rem}
+.svc-tile p,.why-grid p,.step p,.side-card ul,.faq-list details p,.area-more,.area-hoods,.fine,.qs-note,.consent,.opt,.footer-reg,.site-footer,.crumbs ol{font-size:.95rem;color:var(--muted)}
+.process .step p,.estimate .next li,.site-footer{color:#e5ebf5}
+.site-footer a{color:#fff}
+.eyebrow{font-size:.85rem}
+.btn{font-size:.85rem;padding:1rem 1.4rem}
+.btn-lg{font-size:.9rem;padding:1.1rem 1.7rem}
+.nav-link{font-size:.82rem;padding:.8rem .55rem;font-weight:600}
+.mega a{font-size:.9rem}.mega a.hood{font-size:.78rem}
+.brand-name{font-size:1.05rem}
+.header-cta{font-size:.78rem}
+.field label,.label,.quickstart label{font-size:.9rem}
+input,select,textarea{font-size:1rem}
+.tile span{font-size:.85rem}
+.faq-list summary{font-size:1.05rem}
+.mobile-bar a{font-size:.85rem;height:64px}
+@media(max-width:1280px){.header-phone{display:none}}
+.nav-link,.header-cta,.header-phone{white-space:nowrap}
+@media(min-width:1021px){.nav-list>li:first-child{display:none}}
+@media(max-width:1500px){.header-phone{display:none}.brand-name small{display:none}}
+@media(min-width:1000px){.tile-grid{grid-template-columns:repeat(3,1fr)}}
